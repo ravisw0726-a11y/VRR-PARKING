@@ -1,11 +1,11 @@
 {
   "apartment_search": "1031",
-  "license_plate": "ABC1234",
+  "license_plate": "VA SWW9212",
   "vehicle_make": "Toyota",
   "vehicle_model": "Camry",
-  "resident_name": "Your Name",
-  "unit_number": "A-2",
-  "visitor_name": "Guest Name",
+  "resident_name": "RAVI",
+  "unit_number": "10",
+  "visitor_name": "Ravi",
   "visitor_phone": "",
   "visitor_email": "guest@example.com"
 }
